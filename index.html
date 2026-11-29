@@ -106,17 +106,66 @@ th{color:#52657e;background:#f2f6fc}
  #wallList table{min-width:700px}#admin table{min-width:760px}
 }
 @media(prefers-reduced-motion:reduce){.whatsapp-link{animation:none}}
+
+/* Reunion-night visual treatment */
+body{background:
+  radial-gradient(circle at 8% 12%,#2366b966 0,transparent 23%),
+  radial-gradient(circle at 92% 22%,#f4c54238 0,transparent 20%),
+  radial-gradient(circle at 48% 90%,#154f9b66 0,transparent 30%),
+  linear-gradient(135deg,#041238 0%,#092b69 48%,#030d2b 100%);background-attachment:fixed}
+body:before,body:after{content:"";position:fixed;inset:-20%;pointer-events:none;z-index:-1}
+body:before{background-image:
+  radial-gradient(3px 3px at 8% 20%,#ffe58b 98%,transparent),
+  radial-gradient(2px 2px at 21% 72%,#fff 98%,transparent),
+  radial-gradient(3px 3px at 42% 35%,#f7c948 98%,transparent),
+  radial-gradient(2px 2px at 67% 15%,#fff 98%,transparent),
+  radial-gradient(3px 3px at 84% 66%,#ffe58b 98%,transparent),
+  radial-gradient(2px 2px at 93% 38%,#fff 98%,transparent);
+  background-size:320px 280px;opacity:.42;animation:partyDrift 22s linear infinite}
+body:after{background:radial-gradient(ellipse at 50% 0%,#ffd95b12,transparent 55%);animation:partyGlow 6s ease-in-out infinite alternate}
+@keyframes partyDrift{from{transform:translate3d(0,-2%,0)}to{transform:translate3d(3%,3%,0)}}
+@keyframes partyGlow{from{opacity:.35}to{opacity:1}}
+.event-hero,.statcard,.afterparty-card,.network-card{animation:floatIn .7s ease both}
+@keyframes floatIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.event-hero{border-radius:22px;box-shadow:0 18px 44px #0008,0 0 30px #f5ca3840,inset 0 0 55px #66b6ff22}
+.card{backdrop-filter:blur(8px)}
+.payment-panel{background:linear-gradient(145deg,#fff,#eaf1ff);border:1px solid #f1d15b}
+.payment-panel .sectiontitle{margin-bottom:14px}
+.network-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.network-card{border-radius:17px;padding:16px;color:#fff;box-shadow:0 9px 22px #06163855;min-width:0}
+.airtel-card{background:linear-gradient(135deg,#a80c2d,#e32645 58%,#79051d)}
+.mtn-card{background:linear-gradient(135deg,#e5ad00,#ffd84b 58%,#bd7b00);color:#18233b}
+.network-name{display:flex;align-items:center;gap:10px}
+.network-name strong{display:block;font-size:16px}
+.network-name small{display:block;opacity:.8;font-size:11px;margin-top:2px}
+.network-mark{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#ffffff28;border:1px solid #ffffff80;font-size:19px;font-weight:950}
+.network-code{font-size:clamp(22px,4vw,30px);font-weight:950;letter-spacing:.08em;margin:16px 0 10px}
+.network-card .dialbtn{margin:0;background:#fff;color:#152747;padding:10px 16px;box-shadow:0 4px 12px #0002}
+.payment-hint{font-size:13px;line-height:1.55;color:#53657d;margin:14px 2px 0}
+.afterparty-card{position:relative;overflow:hidden;background:linear-gradient(115deg,#071943,#123f83 58%,#7a5411);border:1px solid #f2cf52;color:#fff;box-shadow:0 12px 30px #0006}
+.afterparty-card:after{content:"✦  ✧  ✦";position:absolute;right:14px;top:12px;color:#ffdf70;font-size:22px;letter-spacing:8px;opacity:.8;animation:partyGlow 2.8s ease-in-out infinite alternate}
+.afterparty-kicker{font-size:10px;letter-spacing:.2em;font-weight:900;color:#ffdf70}
+.afterparty-card h2{font-size:clamp(24px,4vw,34px);margin:7px 0;color:#fff}
+.afterparty-card p{max-width:760px;line-height:1.6;color:#edf4ff}
+.afterparty-note{display:inline-block;border:1px solid #f5d36a;border-radius:12px;padding:10px 13px;background:#ffffff12;font-size:13px;font-weight:750}
+.spark{color:#ffdf70;margin-right:6px}
+#wallList{box-shadow:0 10px 28px #00143d22}
+#wallList table{min-width:590px}
+#wallList th{padding:15px 14px}
+#wallList td{padding:14px;font-size:14px}
+#wallList tbody tr{transition:background .2s,transform .2s}
+#wallList tbody tr:hover td{background:#fff8df}
+#wallList .member-no{font-weight:900;color:#9a7415}
+.balance-chip{display:inline-block;padding:7px 11px;border-radius:9px;font-size:12px;font-weight:950;letter-spacing:.02em;white-space:nowrap}
+.balance-chip.balance-due{background:#fff0d2;color:#925500;border:1px solid #f2ce83}
+.balance-chip.balance-good{background:#e2f7eb;color:#12613c;border:1px solid #a8dfbd}
+#wallList .table-total td{background:#eaf1fb!important;font-weight:900}
+@media(max-width:600px){.network-grid{grid-template-columns:1fr}.network-card{padding:14px}.afterparty-card:after{font-size:16px;letter-spacing:4px}}
+@media(prefers-reduced-motion:reduce){body:before,body:after,.event-hero,.statcard,.afterparty-card,.network-card{animation:none!important}}
+
 </style>
 </head>
 <body>
-<header>
-  <div class="brand">
-    <div class="crest"><img src="khs-logo.jpg" alt="KHS Reunion 2026"></div>
-    <div><div class="eyebrow">Old Students Reunion · 2026</div><h1>Kitgum High School</h1></div>
-  </div>
-  <p>Honouring Our Heritage, Reuniting Generations, Inspiring a Brighter Future.</p>
-</header>
-
 <div class="wrap">
   <section class="card event-hero" aria-label="Reunion event information">
     <div class="eyebrow">KITGUM HIGH SCHOOL OLD STUDENTS</div>
@@ -137,15 +186,21 @@ th{color:#52657e;background:#f2f6fc}
   </div>
 
   <section id="home" class="tab">
-    <div class="card">
-      <div class="sectionhead"><h2 class="sectiontitle">Make Your Payment</h2><span class="pillnote">KHS Reunion 2026</span></div>
-      <div class="grid">
-        <div class="card package"><div class="eyebrow">Silver · Airtel</div><h3>Silver – Airtel</h3><div class="stat">UGX 15,000</div><a class="dialbtn" href="tel:*185*9*7277249%23">☎ Dial *185*9*7277249#</a></div>
-        <div class="card package"><div class="eyebrow">Silver · MTN</div><h3>Silver – MTN</h3><div class="stat">UGX 15,000</div><a class="dialbtn" href="tel:*165*3*65625544%23">☎ Dial *165*3*65625544#</a></div>
-        <div class="card package"><div class="eyebrow">Gold · Airtel</div><h3>Gold – Airtel</h3><div class="stat">UGX 30,000</div><a class="dialbtn" href="tel:*185*9*7277249%23">☎ Dial *185*9*7277249#</a></div>
-        <div class="card package"><div class="eyebrow">Gold · MTN</div><h3>Gold – MTN</h3><div class="stat">UGX 30,000</div><a class="dialbtn" href="tel:*165*3*65625544%23">☎ Dial *165*3*65625544#</a></div>
+    <div class="card payment-panel">
+      <h2 class="sectiontitle">Make a Payment</h2>
+      <div class="network-grid">
+        <article class="network-card airtel-card">
+          <div class="network-name"><span class="network-mark">A</span><div><strong>Airtel Money</strong><small>Merchant payment</small></div></div>
+          <div class="network-code">7277249</div>
+          <a class="dialbtn" href="tel:*185*9*7277249%23">Dial Airtel</a>
+        </article>
+        <article class="network-card mtn-card">
+          <div class="network-name"><span class="network-mark">M</span><div><strong>MTN Mobile Money</strong><small>Merchant payment</small></div></div>
+          <div class="network-code">65625544</div>
+          <a class="dialbtn" href="tel:*165*3*65625544%23">Dial MTN</a>
+        </article>
       </div>
-      <div class="notice"><b>How it works:</b> Make your payment, then register using your name, telephone number, amount paid and transaction ID. Every submission stays pending until an administrator verifies and approves it.</div>
+      <p class="payment-hint">After paying, go to Register and submit your transaction reference. Payments remain pending until verified by the administrator.</p>
     </div>
     <div class="grid" id="stats">
       <div class="card statcard"><div class="statlabel">GOLD MEMBERS</div><div class="stat" id="goldMembers">0</div></div>
@@ -153,23 +208,14 @@ th{color:#52657e;background:#f2f6fc}
       <div class="card statcard"><div class="statlabel">PENDING MEMBERS</div><div class="stat" id="pendingCount">0</div></div>
       <div class="card statcard"><div class="statlabel">TOTAL CONTRIBUTION</div><div class="stat" id="total">UGX 0</div></div>
     </div>
+    <section class="card afterparty-card">
+      <div class="afterparty-kicker">THE CELEBRATION CONTINUES</div>
+      <h2>After Party Plan</h2>
+      <p>After the official reunion programme, the celebration continues with music, dancing and time to reconnect with fellow Old Students.</p>
+      <div class="afterparty-note"><span class="spark">✦</span> Detailed after-party programme and arrangements will be announced soon.</div>
+    </section>
     <div class="whatsapp-row"><a class="whatsapp-link" href="https://wa.me/256748185680?text=Hello%20Ricky%2C%20I%27m%20contacting%20you%20for%20guidance%20regarding%20the%20KHS%202026%20Reunion%20Payment%20Portal.%20I%20need%20help%20with%20my%20contribution%20or%20registration" target="_blank" rel="noopener">☘ NEED HELP? CHAT WITH RICKY — 0748185680</a></div>
     <div class="card"><h2 class="sectiontitle">Members Contributed</h2><div id="homeWallList" class="tablewrap" aria-live="polite">Loading approved members…</div></div>
-  </section>
-
-  <section id="home" class="tab">
-    <div class="card">
-      <div class="sectionhead"><h2 class="sectiontitle">Contribution packages</h2><span class="pillnote">KHS Reunion 2026</span></div>
-      <div class="grid">
-        <div class="card package"><div class="eyebrow">Silver</div><h3>Silver Contribution</h3><div class="stat">UGX 15,000</div><p>Half payment toward the UGX 30,000 full contribution.</p></div>
-        <div class="card package"><div class="eyebrow">Gold</div><h3>Gold Contribution</h3><div class="stat">UGX 30,000</div><p>Full contribution.</p></div>
-      </div>
-      <div class="goldline"></div>
-      <h3>Mobile Money instructions</h3>
-      <div class="payment"><b>Airtel Money</b><p>Merchant code: <b>7277249</b></p><p>USSD: <b>*185*9*7277249#</b></p><a class="dialbtn" href="tel:*185*9*7277249%23">☎ Dial Airtel payment code</a><p class="mini">Tap to open your phone dial pad with the code filled in.</p></div>
-      <div class="payment"><b>MTN Mobile Money</b><p>Merchant code: <b>65625544</b></p><p>USSD: <b>*165*3*65625544#</b></p><a class="dialbtn" href="tel:*165*3*65625544%23">☎ Dial MTN payment code</a><p class="mini">Tap to open your phone dial pad with the code filled in.</p></div>
-      <div class="notice"><b>How it works:</b> Make your payment, submit your full name, phone number, amount paid and transaction reference. <b>All entries remain pending</b> until the reunion administrator checks the transaction and approves it. Only approved payments count in the totals and Members Contributed list.</div>
-    </div>
   </section>
 
   <section id="register" class="tab hidden">
@@ -224,7 +270,7 @@ const API='https://vunbjbnkdsgsipkdkxoa.supabase.co/functions/v1/khs-portal';let
 const fmt=n=>'UGX '+Number(n||0).toLocaleString('en-US');
 const msg=(el,t,ok=false)=>{el.textContent=t;el.className=ok?'success':'error'};
 async function call(payload){const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});let d={};try{d=await r.json()}catch{}if(!r.ok)throw new Error(d.error||'Request failed ('+r.status+')');return d}
-async function loadPublic(){try{const d=await call({action:'public_wall'});const list=d.records||[];const goldCount=list.filter(x=>String(x.tier||'').toLowerCase()==='gold').length;const silverCount=list.filter(x=>String(x.tier||'').toLowerCase()==='silver').length;document.getElementById('goldMembers').textContent=goldCount;document.getElementById('silverMembers').textContent=silverCount;document.getElementById('pendingCount').textContent=Number(d.pending||0);document.getElementById('total').textContent=fmt(d.total);const hosts=[document.getElementById('wallList'),document.getElementById('homeWallList')].filter(Boolean);if(!hosts.length)return;if(!list.length){hosts.forEach(host=>host.innerHTML='<div class="empty-state">No approved contributions yet. Approved members will appear here.</div>');return;}const rows=list.map((x,i)=>{const paid=Number(x.amount_paid||0),bal=Math.max(0,30000-paid);return `<tr><td>${String(i+1).padStart(2,'0')}</td><td><strong>${esc(x.full_name)}</strong></td><td>${esc(x.phone||'—')}</td><td>${fmt(paid)}</td><td><span class="badge approved">${esc(String(x.tier||'').toUpperCase())}</span></td><td class="${bal?'balance-due':'balance-good'}">${fmt(bal)}</td></tr>`}).join('');const table=`<table><thead><tr><th>No.</th><th>Member name</th><th>Telephone</th><th>Contribution</th><th>Status</th><th>Balance</th></tr></thead><tbody>${rows}</tbody><tfoot><tr class="table-total"><td colspan="3">TOTAL APPROVED CONTRIBUTIONS</td><td colspan="3">${fmt(d.total)}</td></tr></tfoot></table>`;hosts.forEach(host=>host.innerHTML=table)}catch(e){document.getElementById('wallList').textContent='Unable to load public records. '+e.message}}
+async function loadPublic(){try{const d=await call({action:'public_wall'});const list=d.records||[];const goldCount=list.filter(x=>String(x.tier||'').toLowerCase()==='gold').length;const silverCount=list.filter(x=>String(x.tier||'').toLowerCase()==='silver').length;document.getElementById('goldMembers').textContent=goldCount;document.getElementById('silverMembers').textContent=silverCount;document.getElementById('pendingCount').textContent=Number(d.pending||0);document.getElementById('total').textContent=fmt(d.total);const hosts=[document.getElementById('wallList'),document.getElementById('homeWallList')].filter(Boolean);if(!hosts.length)return;if(!list.length){hosts.forEach(host=>host.innerHTML='<div class="empty-state">No approved contributions yet. Approved members will appear here.</div>');return;}const rows=list.map((x,i)=>{const paid=Number(x.amount_paid||0),bal=Math.max(0,30000-paid);return `<tr><td class="member-no">${String(i+1).padStart(2,'0')}</td><td><strong>${esc(x.full_name)}</strong></td><td>${fmt(paid)}</td><td><span class="badge approved">${esc(String(x.tier||'').toUpperCase())}</span></td><td><span class="balance-chip ${bal?'balance-due':'balance-good'}">${bal?fmt(bal)+' DUE':'FULLY PAID'}</span></td></tr>`}).join('');const table=`<table><thead><tr><th>No.</th><th>Member name</th><th>Contribution</th><th>Stage</th><th>Balance</th></tr></thead><tbody>${rows}</tbody><tfoot><tr class="table-total"><td colspan="2">TOTAL APPROVED CONTRIBUTIONS</td><td colspan="3">${fmt(d.total)}</td></tr></tfoot></table>`;hosts.forEach(host=>host.innerHTML=table)}catch(e){document.getElementById('wallList').textContent='Unable to load public records. '+e.message}}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));document.getElementById(b.dataset.tab).classList.remove('hidden');if(b.dataset.tab==='wall')loadPublic()});
 document.getElementById('regForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);const p=Object.fromEntries(f.entries());p.amount_paid=Number(p.amount_paid);p.action='register';const m=document.getElementById('regMsg');m.textContent='Submitting…';try{const d=await call(p);msg(m,d.message||'Submitted successfully.',true);e.target.reset()}catch(err){msg(m,err.message)}};
