@@ -1,71 +1,219 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kitgum High School — Reunion Payments</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kitgum High School — Reunion Payments</title>
 <style>
-:root{--navy:#123B75;--navy2:#102d52;--blue:#2563EB;--gold:#FACC15;--gold2:#FEF3C7;--ink:#152338;--muted:#718096;--bg:#f4f6fb;--white:#fff;--green:#16744b;--red:#b42318;--line:#e6eaf1}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 15% 8%,#dfe9fa 0,transparent 35%),radial-gradient(ellipse at 90% 15%,#fff1ce 0,transparent 30%),var(--bg)}header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:38px 16px 32px;background:linear-gradient(120deg,#07172e,#163e69 55%,#081a34);border-bottom:3px solid var(--gold)}header:before,header:after{content:"";position:absolute;border-radius:50%;border:1px solid #e8bd5533;width:320px;height:320px;top:-190px}header:before{left:-110px}header:after{right:-110px}.brand{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:13px;margin-bottom:12px}.crest{width:76px;height:76px;filter:drop-shadow(0 6px 14px #0005)}header h1{margin:0;font-size:clamp(26px,5vw,43px);letter-spacing:.03em}header p{margin:9px 0 0;color:#e9eff8}.eyebrow{letter-spacing:.19em;text-transform:uppercase;font-size:11px;color:var(--gold);font-weight:800}.wrap{max-width:1120px;margin:auto;padding:18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}.card{background:linear-gradient(145deg,#fff,#fbfcff);border:1px solid #e7eaf2;border-radius:20px;padding:19px;box-shadow:0 10px 30px #122d5010;margin-bottom:16px}.statcard{position:relative;overflow:hidden}.statcard:after{content:"✦";position:absolute;right:12px;bottom:-16px;font-size:66px;color:#e8bd551f}.stat{font-size:clamp(22px,4vw,30px);font-weight:850;color:var(--navy);letter-spacing:-.02em}.muted{color:var(--muted);font-size:14px}.statlabel{font-weight:750;font-size:13px;color:#66778e;margin-bottom:9px}.tabs{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}.tabs button,button{border:0;border-radius:12px;padding:12px 16px;font-weight:750;cursor:pointer;background:linear-gradient(120deg,#164c82,#2874b9);color:white;box-shadow:0 4px 12px #174b801c;transition:transform .15s,filter .15s}.tabs button:hover,button:hover{transform:translateY(-1px);filter:brightness(1.06)}.tabs button.active{background:linear-gradient(120deg,#07172e,#234e7a);outline:2px solid #e8bd55}.tabs button{background:#e8edf5;color:#153150;box-shadow:none}.tabs button.active{color:white}.secondary{background:#e8edf5!important;color:#102a43!important;box-shadow:none!important}.danger{background:#b42318!important}input,select,textarea{width:100%;padding:13px;border:1px solid #d8e0ed;border-radius:11px;margin:6px 0 14px;font:inherit;background:#fff}input:focus,select:focus{outline:2px solid #8bb6e2;border-color:#8bb6e2}label{font-weight:700;font-size:14px}form{max-width:700px}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}th{color:#63748a;background:#f7f9fc}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:13px}.badge{display:inline-block;padding:5px 9px;border-radius:99px;background:#e8f2fb;font-size:12px;font-weight:800}.badge.approved{background:#e4f6ec;color:var(--green)}.badge.pending{background:#fff2d7;color:#8a5700}.badge.rejected{background:#fee;color:var(--red)}.notice{background:linear-gradient(110deg,#fff8e4,#fff);border:1px solid #f0d88a;border-radius:15px;padding:14px;color:#654c18}.hidden{display:none!important}.actions{display:flex;gap:7px;flex-wrap:wrap}.small{font-size:12px}.wall{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:13px}.person{border:1px solid #e7edf4;border-radius:17px;padding:16px;background:linear-gradient(145deg,#fff,#f9fbff);box-shadow:0 5px 18px #132d5010}.person h3{margin:0 0 7px}.balance{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:700;margin-top:12px}.progress{height:9px;background:#e8edf5;border-radius:30px;overflow:hidden;margin-top:8px}.progress>span{display:block;height:100%;background:linear-gradient(90deg,#e4b64a,#f8d982);border-radius:30px}.footer{text-align:center;color:var(--muted);padding:25px}.payment{border:1px solid #e5edf5;border-radius:15px;padding:16px;margin:9px 0;background:#fff}.sectiontitle{margin-top:0;color:var(--navy)}.error{color:var(--red)}.success{color:var(--green)}.package{background:linear-gradient(145deg,#0b1c35,#194675);color:white;border:1px solid #d6aa4e}.package h3{color:#f3cf78}.package .stat{color:white}.package p{color:#d9e5f4}.goldline{height:2px;background:linear-gradient(90deg,transparent,#e8bd55,transparent);margin:14px 0}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.mini{font-size:12px;color:#6b7b91}.pendingrow{background:#fffdf7}.heroquote{text-align:center;padding:8px 10px;color:#60748b;font-size:14px}.pillnote{display:inline-flex;padding:6px 10px;border-radius:99px;background:#eef3f9;color:#264c72;font-size:12px;font-weight:700}@media(max-width:600px){.wrap{padding:12px}.card{padding:15px}.tabs button{flex:1;padding:10px 8px}.brand{flex-direction:column;gap:6px}}
-
-/* Premium KHS night-sky finish */
-:root{--navy:#071326;--navy2:#102a4b;--gold:#e9bd58;--gold2:#fff0c5;--bg:#071326;--ink:#f2f5fb;--muted:#aebbd0;--line:#29415f}
-body{color:#f2f5fb;background:radial-gradient(circle at 12% 18%,#17416c88 0,transparent 30%),radial-gradient(circle at 88% 12%,#8b682c44 0,transparent 26%),linear-gradient(135deg,#050d1b,#0b1d35 48%,#071326);background-size:140% 140%;animation:ambient 18s ease-in-out infinite alternate;min-height:100vh}
-@keyframes ambient{0%{background-position:0% 0%}100%{background-position:100% 100%}}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(#f5d78366 1px,transparent 1.5px),radial-gradient(#8db8e866 1px,transparent 1.5px);background-size:83px 83px,127px 127px;background-position:0 0,37px 51px;animation:stars 28s linear infinite;opacity:.34}
-@keyframes stars{to{background-position:83px 166px,-90px 178px}}
-header{background:linear-gradient(120deg,#030a16,#102d50 55%,#071326);box-shadow:0 14px 45px #0008}
-.crest.khs-mark{display:grid;place-items:center;width:82px;height:82px;border:2px solid #f0c968;border-radius:50%;background:linear-gradient(145deg,#173e68,#071326);color:#f5d783;font-size:27px;font-weight:950;letter-spacing:.04em;box-shadow:0 0 0 5px #e8bd5520,0 0 28px #e8bd5540}
-.card,.person,.payment{color:#edf3fc;background:linear-gradient(145deg,#122945ed,#0b1b30f2);border-color:#294767;box-shadow:0 14px 34px #0004}
-.sectiontitle,.stat{color:#f5d783}.statlabel,.muted,.mini{color:#b4c2d7}.tabs button{background:#193554;color:#eaf1fb;border:1px solid #315477}.tabs button.active{background:linear-gradient(120deg,#b8872d,#f1d17d);color:#07172e;outline:2px solid #f4d98d}
-input,select,textarea{background:#08182b;color:#f4f7fc;border-color:#34506e}input::placeholder{color:#8fa2bb}th{background:#142b46;color:#f1d48a}td{color:#edf3fc}.tablewrap{border-color:#34506e}.person{background:linear-gradient(145deg,#142e4d,#0b1b30)}.progress{background:#29415f}.notice{background:linear-gradient(110deg,#3b321c,#17263a);border-color:#947638;color:#f7e6b6}.pillnote{background:#213b59;color:#f5d783}.badge{background:#203d5d;color:#eaf2ff}.badge.approved{background:#164a37;color:#baf2d3}.badge.pending{background:#5b431a;color:#ffe3a2}.badge.rejected{background:#5a2529;color:#ffc6c6}.payment b{color:#f5d783}.package{background:linear-gradient(145deg,#0a1a30,#174875);border-color:#bd9447}.footer{color:#9fb0c8}
-.dialbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;margin:5px 0 2px;padding:12px 16px;border-radius:12px;background:linear-gradient(120deg,#bd8b2e,#f4d887);color:#101c2d;font-weight:850;box-shadow:0 5px 18px #d6a83b30}.dialbtn:active{transform:scale(.98)}
-@media(prefers-reduced-motion:reduce){body,body:before{animation:none}}
-
-/* Public contributor table + high-contrast admin workspace */
-#wallList{display:block!important;overflow-x:auto;border:1px solid #385575;border-radius:16px;background:#0a1b30}
+:root{
+  --navy:#123B75;--navy2:#102d52;--blue:#2563EB;--gold:#FACC15;
+  --gold2:#FEF3C7;--ink:#152338;--muted:#64748b;--bg:#f4f7fc;
+  --white:#fff;--green:#16744b;--red:#b42318;--line:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:linear-gradient(135deg,#eef4ff,#fffdf5 55%,#edf3fc);min-height:100vh}
+header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:30px 16px 25px;background:linear-gradient(120deg,#123B75,#2563EB 58%,#102d52);border-bottom:4px solid var(--gold);box-shadow:0 10px 28px #123b7525}
+header:before,header:after{content:"";position:absolute;border-radius:50%;border:1px solid #ffffff30;width:320px;height:320px;top:-205px}
+header:before{left:-110px}header:after{right:-110px}
+.brand{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:10px}
+.crest{width:82px;height:82px;flex:0 0 82px;border:2px solid var(--gold);border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;box-shadow:0 0 0 5px #ffffff20,0 8px 22px #061a3b55}
+.crest img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+header h1{margin:0;font-size:clamp(25px,5vw,42px);letter-spacing:.02em}
+header p{margin:9px 0 0;color:#f2f6ff;font-size:15px}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#ffe58a;font-weight:850}
+.wrap{max-width:1120px;margin:auto;padding:18px}
+.card{background:#fff;border:1px solid #e5eaf2;border-radius:19px;padding:19px;box-shadow:0 9px 28px #123b7510;margin-bottom:16px}
+.event-hero{position:relative;text-align:center;padding:25px 18px;background:linear-gradient(135deg,#fff,#f2f7ff);border:1px solid #d8e5f8;border-top:5px solid var(--gold);overflow:hidden}
+.event-hero:after{content:"KHS";position:absolute;right:12px;bottom:-28px;font-size:92px;font-weight:950;color:#123b7508;pointer-events:none}
+.event-hero>*{position:relative;z-index:1}
+.event-hero h2{margin:0 0 8px;color:var(--navy);font-size:clamp(23px,4vw,32px)}
+.event-slogan{max-width:720px;margin:0 auto 17px;color:#52657e;font-weight:600}
+.event-details{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:15px}
+.event-detail{background:#fff;border:1px solid #dbe5f2;border-radius:13px;padding:11px 15px;min-width:150px;box-shadow:0 4px 12px #123b7509}
+.event-detail strong{display:block;color:var(--navy);font-size:15px}
+.event-detail span{display:block;color:#64748b;font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:800;margin-bottom:4px}
+.whatsapp-row{text-align:center;padding:12px 8px 16px}
+.whatsapp-link{color:#fff;background:#16a34a;padding:13px 22px;border-radius:30px;font-weight:900;text-decoration:none;display:inline-block;font-size:15px;box-shadow:0 0 12px #16a34a55;animation:pulse 1.7s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:14px}
+.statcard{position:relative;overflow:hidden}
+.statcard:after{content:"✦";position:absolute;right:12px;bottom:-16px;font-size:66px;color:#e8bd551f}
+.stat{font-size:clamp(22px,4vw,30px);font-weight:850;color:var(--navy);letter-spacing:-.02em}
+.statlabel{font-weight:800;font-size:12px;color:#64748b;margin-bottom:9px;letter-spacing:.04em}
+.muted{color:var(--muted);font-size:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}
+.tabs button,button{border:0;border-radius:12px;padding:12px 16px;font-weight:800;cursor:pointer;background:linear-gradient(120deg,#164c82,#2874b9);color:#fff;box-shadow:0 4px 12px #174b801c;transition:transform .15s,filter .15s}
+.tabs button:hover,button:hover{transform:translateY(-1px);filter:brightness(1.05)}
+.tabs button{background:#e7eef9;color:#153150;box-shadow:none;border:1px solid #d8e4f4}
+.tabs button.active{background:linear-gradient(120deg,#123B75,#2563EB);color:#fff;outline:2px solid var(--gold)}
+.secondary{background:#e8edf5!important;color:#102a43!important;box-shadow:none!important}
+.danger{background:#b42318!important}
+input,select,textarea{width:100%;padding:13px;border:1px solid #d8e0ed;border-radius:11px;margin:6px 0 14px;font:inherit;background:#fff;color:#152338}
+input:focus,select:focus,textarea:focus{outline:2px solid #8bb6e2;border-color:#8bb6e2}
+label{font-weight:750;font-size:14px}
+form{max-width:700px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
+th{color:#52657e;background:#f2f6fc}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:13px}
+.badge{display:inline-block;padding:5px 9px;border-radius:99px;background:#e8f2fb;font-size:12px;font-weight:800}
+.badge.approved{background:#e4f6ec;color:var(--green)}
+.badge.pending{background:#fff2d7;color:#8a5700}
+.badge.rejected{background:#fee;color:var(--red)}
+.notice{background:linear-gradient(110deg,#fff8e4,#fff);border:1px solid #f0d88a;border-radius:15px;padding:14px;color:#654c18}
+.hidden{display:none!important}
+.actions{display:flex;gap:7px;flex-wrap:wrap}
+.small{font-size:12px}
+.balance-good{color:#16744b;font-weight:800}.balance-due{color:#9a6200;font-weight:800}
+.table-total td{background:#eef4fc;font-weight:850;color:#123B75;border-top:2px solid #d3a72e}
+.empty-state{padding:22px;color:#64748b}
+.footer{text-align:center;color:#64748b;padding:25px}
+.payment{border:1px solid #e5edf5;border-radius:15px;padding:16px;margin:9px 0;background:#fff}
+.sectiontitle{margin-top:0;color:var(--navy)}
+.error{color:var(--red)}.success{color:var(--green)}
+.package{background:linear-gradient(145deg,#123B75,#1e5d9c);color:#fff;border:1px solid #d6aa4e}
+.package h3{color:#ffe28a}.package .stat{color:#fff}.package p{color:#e3edfb}
+.goldline{height:2px;background:linear-gradient(90deg,transparent,#e8bd55,transparent);margin:14px 0}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mini{font-size:12px;color:#6b7b91}
+.pendingrow{background:#fffdf7}
+.pillnote{display:inline-flex;padding:6px 10px;border-radius:99px;background:#eef3f9;color:#264c72;font-size:12px;font-weight:800}
+.dialbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;margin:5px 0 2px;padding:12px 16px;border-radius:12px;background:linear-gradient(120deg,#bd8b2e,#f4d887);color:#101c2d;font-weight:850;box-shadow:0 5px 18px #d6a83b30}
+.dialbtn:active{transform:scale(.98)}
+#wallList{display:block!important;overflow-x:auto;border:1px solid #dbe5f2;border-radius:16px;background:#fff}
 #wallList table{min-width:760px;width:100%;border-collapse:separate;border-spacing:0}
-#wallList th{background:linear-gradient(110deg,#173653,#21496c);color:#f5d783;font-size:12px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;border-bottom:1px solid #54708d}
-#wallList td{background:#102741;color:#f1f5fb;border-bottom:1px solid #294663;font-size:13px}
-#wallList tr:nth-child(even) td{background:#132d4a}
+#wallList th{background:linear-gradient(110deg,#173653,#21496c);color:#ffe28a;font-size:12px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+#wallList td{background:#fff;color:#24364d;border-bottom:1px solid #e5edf5;font-size:13px}
+#wallList tr:nth-child(even) td{background:#f6f9fe}
 #wallList tr:last-child td{border-bottom:0}
-#wallList .balance-good{color:#9ee4bd;font-weight:800}
-#wallList .balance-due{color:#ffd37b;font-weight:800}
-#wallList .table-total td{background:#1b3b5d!important;color:#ffe2a0;font-weight:850;border-top:2px solid #bd9447}
-#wallList .empty-state{padding:22px;color:#d9e5f4}
-#admin .card{background:linear-gradient(145deg,#102945f5,#091a2eF5);border:1px solid #426181;color:#f3f6fc;box-shadow:0 16px 40px #0007}
-#admin .sectiontitle,#admin h3{color:#f5d783}
-#admin label{color:#e8eef8}
-#admin input,#admin select,#admin textarea{background:rgba(4,15,29,.78)!important;color:#fff!important;border:1px solid #54708d!important;box-shadow:inset 0 1px 5px #0005}
-#admin input::placeholder{color:#aabbd0}
-#admin input:focus,#admin select:focus{outline:2px solid #dcb85d;border-color:#e8bd55}
-#admin .tablewrap{border:1px solid #496987;background:#0a1b30}
-#admin table{border-collapse:separate;border-spacing:0;min-width:760px}
-#admin th{background:#1c3b5b!important;color:#f7d987!important;border-bottom:1px solid #58728d;white-space:nowrap}
-#admin td{background:#102741!important;color:#f3f6fc!important;border-bottom:1px solid #2d4b69!important}
-#admin tr:nth-child(even) td{background:#142e4b!important}
-#admin tr.pendingrow td{background:#3b321e!important;color:#fff1c8!important}
-#admin td small{color:#c4d2e3!important}
-#admin .notice{background:linear-gradient(110deg,#3b321c,#17263a)!important;color:#ffe9b3!important;border-color:#947638!important}
-#admin hr{border:0;border-top:1px solid #3b5875;margin:24px 0}
-#admin .success{color:#9ee4bd}#admin .error{color:#ffb6b6}
-#admin .badge.approved{background:#14533c;color:#bdf3d4}
-#admin .badge.pending{background:#61491c;color:#ffe4a6}
-#admin .badge.rejected{background:#652d35;color:#ffd0d0}
+#admin .card{background:#fff;border:1px solid #dbe5f2;color:#152338;box-shadow:0 12px 30px #123b7512}
+#admin .sectiontitle,#admin h3{color:#123B75}
+#admin label{color:#24364d}
+#admin input,#admin select,#admin textarea{background:#fff!important;color:#152338!important;border:1px solid #cbd7e6!important}
+#admin .tablewrap{border:1px solid #dbe5f2;background:#fff}
+#admin th{background:#eaf1fb!important;color:#173653!important;white-space:nowrap}
+#admin td{background:#fff!important;color:#24364d!important}
+#admin tr:nth-child(even) td{background:#f6f9fe!important}
+#admin tr.pendingrow td{background:#fff8e6!important;color:#654c18!important}
+#admin td small{color:#64748b!important}
+#admin .notice{background:#fff8e4!important;color:#654c18!important;border-color:#f0d88a!important}
+#admin hr{border:0;border-top:1px solid #dbe5f2;margin:24px 0}
+#admin .success{color:#16744b}#admin .error{color:#b42318}
 #admin .actions button{min-width:110px}
-@media(max-width:600px){#wallList table{min-width:700px}#admin table{min-width:760px}}
-@keyframes pulse {
-  0% { transform:scale(1); }
-  50% { transform:scale(1.06); }
-  100% { transform:scale(1); }
-          }
-</style></head><body>
-<header><div class="brand"><div class="crest khs-mark">   <img src="khs-logo.jpg" alt="KHS Reunion 2026" style="width:100%;height:100%;object-fit:contain;border-radius:50%;"> </div><div><div class="eyebrow">Old Students Reunion · 2026</div><h1>Kitgum High School</h1></div></div><p>Reconnecting. Celebrating. Building our legacy.</p></header><div style="text-align:center;padding:12px;"><a href="https://wa.me/256748185680?text=Hello%20Ricky%2C%20I%27m%20contacting%20you%20for%20guidance%20regarding%20the%20KHS%202026%20Reunion%20Payment%20Portal.%20I%20need%20help%20with%20my%20contribution%20or%20registration" target="_blank" rel="noopener" style="color:#ffffff;background:#16a34a;padding:13px 22px;border-radius:30px;font-weight:900;text-decoration:none;display:inline-block;font-size:16px;box-shadow:0 0 12px rgba(22,163,74,.65);animation:pulse 1.5s infinite;">👇 NEED HELP? CHAT WITH RICKY — 👇 0748185680</a></div>
-<div class="wrap"><div class="grid" id="stats"><div class="card statcard"><div class="statlabel">TOTAL VERIFIED CONTRIBUTIONS</div><div class="stat" id="total">UGX 0</div></div><div class="card statcard"><div class="statlabel">GOLD CONTRIBUTIONS</div><div class="stat" id="goldTotal">UGX 0</div></div><div class="card statcard"><div class="statlabel">SILVER CONTRIBUTIONS</div><div class="stat" id="silverTotal">UGX 0</div></div><div class="card statcard"><div class="statlabel">AWAITING ADMIN REVIEW</div><div class="stat" id="pendingCount">0</div></div></div>
-<div class="tabs"><button class="active" data-tab="home">Home & Payments</button><button data-tab="register">Register</button><button data-tab="wall">Members Contributed</button><button data-tab="admin">Admin</button></div>
-<section id="home" class="tab"> <div class="card" style="text-align:center;padding:22px;margin-bottom:18px;"> <h2 style="color:#FACC15;">KHS REUNION 2026</h2> <p>Honouring Our Heritage, Reuniting Generations, Inspiring a Brighter Future.</p> <h3>30th December 2026</h3> <p>10:00 AM – 6:00 PM</p> <p><strong>Venue:</strong> Kitgum High School</p> <p>Night entertainment at D Plus, subject to confirmation.</p> </div><div class="card"><div class="sectionhead"><h2 class="sectiontitle">Contribution packages</h2><span class="pillnote">VIP Reunion 2026</span></div><div class="grid"><div class="card package"><div class="eyebrow">Silver</div><h3>Silver Contribution</h3><div class="stat">UGX 15,000</div><p>Half payment toward the UGX 30,000 full contribution</p></div><div class="card package"><div class="eyebrow">Gold</div><h3>Gold Contribution</h3><div class="stat">UGX 30,000</div><p>Full contribution target</p></div></div><div class="goldline"></div><h3>Mobile Money instructions</h3><div class="payment"><b>Airtel Money</b><p>Merchant code: <b>7277249</b></p><p>USSD: <b>*185*9*7277249#</b></p><a class="dialbtn" href="tel:*185*9*7277249%23">&#128222; Dial Airtel payment code</a><p class="mini">Tap to open your phone dial pad with the code filled in.</p></div><div class="payment"><b>MTN Mobile Money</b><p>Merchant code: <b>65625544</b></p><p>USSD: <b>*165*3*65625544#</b></p><a class="dialbtn" href="tel:*165*3*65625544%23">&#128222; Dial MTN payment code</a><p class="mini">Tap to open your phone dial pad with the code filled in.</p></div><div class="notice"><b>How it works:</b> Make your payment, submit your full name, phone number, amount paid and transaction reference. <b>All entries remain pending</b> until the reunion administrator checks the transaction and approves it. Only approved payments count in the totals and Members Contributed list.</div></div></section>
-<section id="register" class="tab hidden"><div class="card"><h2 class="sectiontitle">Submit your registration</h2><form id="regForm"><label>Full name</label><input name="full_name" required><label>Phone number</label><input name="phone" type="tel" required placeholder="07... or 256..."><label>Class / year (optional)</label><input name="school_year"><label>Contribution stage</label><select name="tier" required><option value="">Choose contribution stage</option><option value="silver">Silver — Half payment (UGX 15,000)</option><option value="gold">Gold — Full payment (UGX 30,000)</option></select><p class="mini">Every member has a UGX 30,000 target. If you pay in instalments, use the same phone number each time. Your approved payments will be combined automatically.</p><label>Amount paid (UGX)</label><input name="amount_paid" type="number" min="1" required placeholder="Enter amount actually paid (UGX)"><label>Transaction reference</label><input name="transaction_id" required><button type="submit">Submit registration</button><p id="regMsg"></p></form></div></section>
-<section id="wall" class="tab hidden"><div class="card"><h2 class="sectiontitle">Members Contributed</h2><p class="muted">Verified contributions only. All members have a UGX 30,000 target. Silver means half paid; Gold means fully paid. Approved payments made using the same phone number are added together.</p><div id="wallList" class="tablewrap" aria-live="polite">Loading verified members…</div></div></section>
-<section id="admin" class="tab hidden"><div class="card"><h2 class="sectiontitle">Admin dashboard</h2><div id="adminLogin"><label>Admin password</label><input id="adminPass" type="password" placeholder="Enter password"><button id="loginBtn">Unlock</button><p id="adminMsg"></p></div><div id="adminPanel" class="hidden"><div class="actions"><button class="secondary" id="refreshAdmin">Refresh</button><button class="secondary" id="logoutBtn">Lock</button></div><h3>Payment verification & approvals</h3><p class="notice">Check the transaction reference against the mobile-money statement before approving. Approved amounts are reflected in public totals and member balances.</p><div class="tablewrap"><table><thead><tr><th>Name</th><th>Package</th><th>Amount</th><th>Status</th><th>Details</th><th>Action</th></tr></thead><tbody id="adminRows"></tbody></table></div><hr><h3>Record cash contribution</h3><form id="cashForm"><label>Full name</label><input name="full_name" required><label>Phone number</label><input name="phone" required><label>Class / year</label><input name="school_year"><label>Package</label><select name="tier" required><option value="silver">Silver</option><option value="gold">Gold</option></select><label>Amount received (UGX)</label><input name="amount_paid" type="number" min="1" required placeholder="Enter amount actually paid (UGX)"><label>Notes (optional)</label><input name="notes"><button type="submit">Save cash entry</button><p id="cashMsg"></p></form></div></div></section>
-<div class="footer">Kitgum High School Old Students · Reunion 2026</div></div>
+@media(max-width:600px){
+ .wrap{padding:12px}.card{padding:15px}.tabs button{flex:1;padding:10px 8px}
+ .brand{flex-direction:column;gap:7px}.event-detail{flex:1 1 140px}
+ #wallList table{min-width:700px}#admin table{min-width:760px}
+}
+@media(prefers-reduced-motion:reduce){.whatsapp-link{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="crest"><img src="khs-logo.jpg" alt="KHS Reunion 2026"></div>
+    <div><div class="eyebrow">Old Students Reunion · 2026</div><h1>Kitgum High School</h1></div>
+  </div>
+  <p>Honouring Our Heritage, Reuniting Generations, Inspiring a Brighter Future.</p>
+</header>
+
+<div class="wrap">
+  <section class="card event-hero" aria-label="Reunion event information">
+    <div class="eyebrow" style="color:#9a741c">Save the date</div>
+    <h2>KHS REUNION 2026</h2>
+    <p class="event-slogan">A day to reconnect, celebrate our shared history and build a brighter future together.</p>
+    <div class="event-details">
+      <div class="event-detail"><span>Date</span><strong>30th December 2026</strong></div>
+      <div class="event-detail"><span>Time</span><strong>10:00 AM – 6:00 PM</strong></div>
+      <div class="event-detail"><span>Main venue</span><strong>Kitgum High School</strong></div>
+    </div>
+    <p class="muted" style="margin:16px 0 0"><strong>Night entertainment:</strong> D Plus — subject to confirmation.</p>
+  </section>
+
+  <div class="whatsapp-row">
+    <a class="whatsapp-link" href="https://wa.me/256748185680?text=Hello%20Ricky%2C%20I%27m%20contacting%20you%20for%20guidance%20regarding%20the%20KHS%202026%20Reunion%20Payment%20Portal.%20I%20need%20help%20with%20my%20contribution%20or%20registration" target="_blank" rel="noopener">👇 NEED HELP? CHAT WITH RICKY — 0748185680</a>
+  </div>
+
+  <div class="grid" id="stats">
+    <div class="card statcard"><div class="statlabel">TOTAL VERIFIED CONTRIBUTIONS</div><div class="stat" id="total">UGX 0</div></div>
+    <div class="card statcard"><div class="statlabel">GOLD CONTRIBUTIONS</div><div class="stat" id="goldTotal">UGX 0</div></div>
+    <div class="card statcard"><div class="statlabel">SILVER CONTRIBUTIONS</div><div class="stat" id="silverTotal">UGX 0</div></div>
+    <div class="card statcard"><div class="statlabel">AWAITING ADMIN REVIEW</div><div class="stat" id="pendingCount">0</div></div>
+  </div>
+
+  <div class="tabs">
+    <button class="active" data-tab="home">Home & Payments</button>
+    <button data-tab="register">Register</button>
+    <button data-tab="wall">Members Contributed</button>
+    <button data-tab="admin">Admin</button>
+  </div>
+
+  <section id="home" class="tab">
+    <div class="card">
+      <div class="sectionhead"><h2 class="sectiontitle">Contribution packages</h2><span class="pillnote">KHS Reunion 2026</span></div>
+      <div class="grid">
+        <div class="card package"><div class="eyebrow">Silver</div><h3>Silver Contribution</h3><div class="stat">UGX 15,000</div><p>Half payment toward the UGX 30,000 full contribution.</p></div>
+        <div class="card package"><div class="eyebrow">Gold</div><h3>Gold Contribution</h3><div class="stat">UGX 30,000</div><p>Full contribution.</p></div>
+      </div>
+      <div class="goldline"></div>
+      <h3>Mobile Money instructions</h3>
+      <div class="payment"><b>Airtel Money</b><p>Merchant code: <b>7277249</b></p><p>USSD: <b>*185*9*7277249#</b></p><a class="dialbtn" href="tel:*185*9*7277249%23">☎ Dial Airtel payment code</a><p class="mini">Tap to open your phone dial pad with the code filled in.</p></div>
+      <div class="payment"><b>MTN Mobile Money</b><p>Merchant code: <b>65625544</b></p><p>USSD: <b>*165*3*65625544#</b></p><a class="dialbtn" href="tel:*165*3*65625544%23">☎ Dial MTN payment code</a><p class="mini">Tap to open your phone dial pad with the code filled in.</p></div>
+      <div class="notice"><b>How it works:</b> Make your payment, submit your full name, phone number, amount paid and transaction reference. <b>All entries remain pending</b> until the reunion administrator checks the transaction and approves it. Only approved payments count in the totals and Members Contributed list.</div>
+    </div>
+  </section>
+
+  <section id="register" class="tab hidden">
+    <div class="card"><h2 class="sectiontitle">Submit your registration</h2>
+      <form id="regForm">
+        <label>Full name</label><input name="full_name" required>
+        <label>Phone number</label><input name="phone" type="tel" required placeholder="07... or 256...">
+        <label>Class / year (optional)</label><input name="school_year">
+        <label>Contribution stage</label><select name="tier" required><option value="">Choose contribution stage</option><option value="silver">Silver — Half payment (UGX 15,000)</option><option value="gold">Gold — Full payment (UGX 30,000)</option></select>
+        <p class="mini">Every member has a UGX 30,000 target. If you pay in instalments, use the same phone number each time. Your approved payments will be combined automatically.</p>
+        <label>Amount paid (UGX)</label><input name="amount_paid" type="number" min="1" required placeholder="Enter amount actually paid (UGX)">
+        <label>Transaction reference</label><input name="transaction_id" required>
+        <button type="submit">Submit registration</button><p id="regMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="wall" class="tab hidden">
+    <div class="card"><h2 class="sectiontitle">Members Contributed</h2>
+      <p class="muted">Verified contributions only. All members have a UGX 30,000 target. Silver means half paid; Gold means fully paid. Approved payments made using the same phone number are added together.</p>
+      <div id="wallList" class="tablewrap" aria-live="polite">Loading verified members…</div>
+    </div>
+  </section>
+
+  <section id="admin" class="tab hidden">
+    <div class="card"><h2 class="sectiontitle">Admin dashboard</h2>
+      <div id="adminLogin"><label>Admin password</label><input id="adminPass" type="password" placeholder="Enter password"><button id="loginBtn">Unlock</button><p id="adminMsg"></p></div>
+      <div id="adminPanel" class="hidden">
+        <div class="actions"><button class="secondary" id="refreshAdmin">Refresh</button><button class="secondary" id="logoutBtn">Lock</button></div>
+        <h3>Payment verification & approvals</h3>
+        <p class="notice">Check the transaction reference against the mobile-money statement before approving. Approved amounts are reflected in public totals and member balances.</p>
+        <div class="tablewrap"><table><thead><tr><th>Name</th><th>Package</th><th>Amount</th><th>Status</th><th>Details</th><th>Action</th></tr></thead><tbody id="adminRows"></tbody></table></div>
+        <hr>
+        <h3>Record cash contribution</h3>
+        <form id="cashForm">
+          <label>Full name</label><input name="full_name" required>
+          <label>Phone number</label><input name="phone" required>
+          <label>Class / year</label><input name="school_year">
+          <label>Package</label><select name="tier" required><option value="silver">Silver</option><option value="gold">Gold</option></select>
+          <label>Amount received (UGX)</label><input name="amount_paid" type="number" min="1" required placeholder="Enter amount actually paid (UGX)">
+          <label>Notes (optional)</label><input name="notes">
+          <button type="submit">Save cash entry</button><p id="cashMsg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+  <div class="footer">Kitgum High School Old Students · Reunion 2026</div>
+</div>
+
 <script>
 const API='https://vunbjbnkdsgsipkdkxoa.supabase.co/functions/v1/khs-portal';let adminPassword='';let records=[];
-const fmt=n=>'UGX '+Number(n||0).toLocaleString('en-US');const msg=(el,t,ok=false)=>{el.textContent=t;el.className=ok?'success':'error'};
+const fmt=n=>'UGX '+Number(n||0).toLocaleString('en-US');
+const msg=(el,t,ok=false)=>{el.textContent=t;el.className=ok?'success':'error'};
 async function call(payload){const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});let d={};try{d=await r.json()}catch{}if(!r.ok)throw new Error(d.error||'Request failed ('+r.status+')');return d}
 async function loadPublic(){try{const d=await call({action:'public_wall'});document.getElementById('total').textContent=fmt(d.total);document.getElementById('goldTotal').textContent=fmt(d.gold);document.getElementById('silverTotal').textContent=fmt(d.silver);document.getElementById('pendingCount').textContent=d.pending||0;const list=d.records||[];const host=document.getElementById('wallList');if(!list.length){host.innerHTML='<div class="empty-state">No approved contributions yet. Approved members will appear here.</div>';}else{const rows=list.map((x,i)=>{const target=30000,paid=Number(x.amount_paid||0),bal=Math.max(0,target-paid),pct=Math.min(100,Math.round(paid/target*100));return `<tr><td>${String(i+1).padStart(2,'0')}</td><td><strong>${esc(x.full_name)}</strong></td><td>${esc(x.school_year||'—')}</td><td><span class="badge approved">${esc(String(x.tier||'').toUpperCase())}</span></td><td>${fmt(paid)}</td><td>${fmt(target)}</td><td class="${bal?'balance-due':'balance-good'}">${fmt(bal)}</td><td>${pct}%</td></tr>`}).join('');const total=list.reduce((a,x)=>a+Number(x.amount_paid||0),0);host.innerHTML=`<table><thead><tr><th>No.</th><th>Member name</th><th>Class / year</th><th>Package</th><th>Paid (UGX)</th><th>Target (UGX)</th><th>Balance (UGX)</th><th>Complete</th></tr></thead><tbody>${rows}</tbody><tfoot><tr class="table-total"><td colspan="4">TOTAL VERIFIED CONTRIBUTIONS</td><td colspan="4">${fmt(total)}</td></tr></tfoot></table>`}}catch(e){document.getElementById('wallList').textContent='Unable to load public records. '+e.message}}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
@@ -74,7 +222,10 @@ document.getElementById('regForm').onsubmit=async e=>{e.preventDefault();const f
 async function adminLoad(){const d=await call({action:'admin_list',admin_password:adminPassword});records=d.records||[];document.getElementById('adminRows').innerHTML=records.map(x=>`<tr class='${x.status==='pending'?'pendingrow':''}'><td>${esc(x.full_name)}<br><small>${esc(x.phone)}</small></td><td>${esc(x.tier)}</td><td>${fmt(x.amount_paid)}</td><td><span class="badge ${esc(x.status)}">${esc(x.status)}</span></td><td>${esc(x.transaction_id||'Cash')}<br><small>${esc(x.school_year||'')}</small></td><td><div class="actions">${x.status==='pending'?`<button onclick="updateStatus('${esc(x.id)}','approved')">Verify & Approve</button><button class="danger" onclick="updateStatus('${esc(x.id)}','rejected')">Reject</button>`:`<button class="secondary" onclick="updateStatus('${esc(x.id)}','pending')">Set pending</button>`}</div></td></tr>`).join('')}
 window.updateStatus=async(id,status)=>{const row=records.find(r=>r.id===id);if(status==='approved'&&row){if(!confirm('Verify this payment before approving.\n\nMember: '+row.full_name+'\nAmount: '+fmt(row.amount_paid)+'\nTransaction ID: '+(row.transaction_id||'Cash entry')+'\n\nHave you confirmed this transaction in the mobile-money account?'))return;}if(status==='rejected'&&row&&!confirm('Reject payment entry for '+row.full_name+'?'))return;try{await call({action:'admin_update',admin_password:adminPassword,id,status});await adminLoad();await loadPublic()}catch(e){alert(e.message)}};
 document.getElementById('loginBtn').onclick=async()=>{adminPassword=document.getElementById('adminPass').value;const m=document.getElementById('adminMsg');try{await adminLoad();document.getElementById('adminLogin').classList.add('hidden');document.getElementById('adminPanel').classList.remove('hidden');m.textContent=''}catch(e){msg(m,e.message);adminPassword=''}};
-document.getElementById('refreshAdmin').onclick=async()=>{try{await adminLoad();await loadPublic()}catch(e){alert(e.message)}};document.getElementById('logoutBtn').onclick=()=>{adminPassword='';document.getElementById('adminPanel').classList.add('hidden');document.getElementById('adminLogin').classList.remove('hidden');document.getElementById('adminPass').value=''};
+document.getElementById('refreshAdmin').onclick=async()=>{try{await adminLoad();await loadPublic()}catch(e){alert(e.message)}};
+document.getElementById('logoutBtn').onclick=()=>{adminPassword='';document.getElementById('adminPanel').classList.add('hidden');document.getElementById('adminLogin').classList.remove('hidden');document.getElementById('adminPass').value=''};
 document.getElementById('cashForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);const p=Object.fromEntries(f.entries());p.amount_paid=Number(p.amount_paid);p.action='admin_cash';p.admin_password=adminPassword;const m=document.getElementById('cashMsg');m.textContent='Saving…';try{const d=await call(p);msg(m,d.message||'Saved.',true);e.target.reset();await adminLoad();await loadPublic()}catch(err){msg(m,err.message)}};
 loadPublic();setInterval(loadPublic,30000);
-</script></body></html>
+</script>
+</body>
+</html>
