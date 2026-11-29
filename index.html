@@ -171,6 +171,84 @@ body:after{background:radial-gradient(ellipse at 50% 0%,#ffd95b12,transparent 55
 .register-prompt .register-arrow{display:inline-flex;align-items:center;gap:12px;font-size:16px;padding:14px 24px;background:linear-gradient(100deg,#123b75,#2563eb);color:#fff;border:0;border-radius:999px;font-weight:900;box-shadow:0 8px 22px #123b7540;cursor:pointer}
 .register-prompt .register-arrow:after{content:"→";font-size:23px;line-height:1}
 
+
+
+/* Compact, lively KHS dashboard refresh */
+:root{--red:#c62828}
+body{position:relative;isolation:isolate;background:linear-gradient(135deg,#061535 0%,#102d60 52%,#07152f 100%);}
+body:before,body:after{z-index:-1;inset:0;}
+body:before{inset:-12%;opacity:.48;background-image:radial-gradient(3px 3px at 8% 20%,#ffe58b 98%,transparent),radial-gradient(2px 2px at 21% 72%,#fff 98%,transparent),radial-gradient(3px 3px at 42% 35%,#f7c948 98%,transparent),radial-gradient(2px 2px at 67% 15%,#fff 98%,transparent),radial-gradient(3px 3px at 84% 66%,#ffe58b 98%,transparent),radial-gradient(2px 2px at 93% 38%,#fff 98%,transparent);background-size:260px 230px;animation:partyDrift 18s linear infinite;}
+body:after{background:radial-gradient(ellipse at 15% 15%,#1e90ff25,transparent 42%),radial-gradient(ellipse at 85% 75%,#ffd34d20,transparent 40%);animation:partyGlow 5s ease-in-out infinite alternate;}
+.wrap{position:relative;z-index:1;max-width:1040px;padding:12px 16px 18px;}
+.card{border-radius:15px;padding:14px;margin-bottom:12px;box-shadow:0 7px 20px #0005;}
+.event-hero{padding:14px 14px 13px;border-radius:16px;border-top-width:3px;box-shadow:0 10px 24px #0006,0 0 18px #f5ca3825,inset 0 0 28px #66b6ff18;}
+.event-hero .eyebrow{font-size:9px;letter-spacing:.14em;}
+.event-hero h2{font-size:clamp(23px,4vw,32px);line-height:1.08;margin:4px 0 5px;text-shadow:0 2px 8px #0008;}
+.event-slogan{font-size:clamp(12px,1.8vw,15px);line-height:1.35;margin:0 auto 9px;font-weight:650;}
+.event-details{gap:7px;margin-top:9px;}
+.event-detail{min-width:0;flex:1 1 150px;padding:8px 10px;border-radius:10px;box-shadow:0 3px 10px #00143d66;}
+.event-detail span{font-size:9px;margin-bottom:2px;}
+.event-detail strong{font-size:13px;}
+#stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:11px 0 12px;}
+#stats .statcard{min-height:82px;padding:11px 12px;margin:0;border-radius:13px;display:flex;flex-direction:column;justify-content:center;gap:5px;box-shadow:0 6px 16px #0004;animation:tileEnter .55s ease both;}
+#stats .statlabel{font-size:10px;line-height:1.15;letter-spacing:.045em;margin:0;color:inherit;opacity:.9;}
+#stats .stat{font-size:clamp(17px,2.7vw,25px);line-height:1.15;overflow-wrap:anywhere;}
+#stats .statcard:nth-child(1){background:linear-gradient(135deg,#173c72,#0b1f43);border:1px solid #d8b64b;color:#ffe28a;}
+#stats .statcard:nth-child(1) .stat{color:#fff1ad;}
+#stats .statcard:nth-child(2){background:linear-gradient(135deg,#fff1a8,#d49a19);border:1px solid #ffdf65;color:#533700;}
+#stats .statcard:nth-child(2) .stat{color:#4b3100;}
+#stats .statcard:nth-child(3){background:linear-gradient(135deg,#f8fafc,#aeb9c8);border:1px solid #fff;color:#263449;}
+#stats .statcard:nth-child(3) .stat{color:#17263c;}
+#stats .statcard:nth-child(4){background:linear-gradient(135deg,#fff0f0,#d85b63);border:1px solid #ffb5b5;color:#641b22;}
+#stats .statcard:nth-child(4) .stat{color:#641b22;}
+@keyframes tileEnter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.tabs{gap:7px;margin:10px 0 13px;padding:7px;border-radius:12px;}
+.tabs button{padding:9px 12px;border-radius:9px;font-size:12px;}
+.sectiontitle{font-size:17px;padding:10px 13px;border-radius:10px;margin-bottom:10px;}
+.payment-panel{padding:13px;}
+.network-grid{gap:9px;}
+.network-card{padding:12px;border-radius:13px;}
+.network-name strong{font-size:14px;}
+.network-mark{width:30px;height:30px;font-size:16px;}
+.network-code{font-size:clamp(19px,3vw,25px);margin:10px 0 8px;}
+.network-card .dialbtn{padding:8px 13px;font-size:12px;}
+.payment-hint{font-size:12px;margin-top:9px;}
+.register-prompt{padding:14px;margin:12px 0;border-radius:14px;}
+.register-prompt h2{font-size:18px;margin:5px 0;}
+.register-prompt p{font-size:13px;margin:5px 0 9px;}
+.register-prompt .register-arrow{font-size:13px;padding:10px 17px;gap:9px;}
+.whatsapp-row{padding:8px 6px 12px;}
+.whatsapp-link{font-size:12px;padding:10px 16px;}
+#wallList th,#wallList td{padding:10px 11px;}
+.balance-chip.balance-due{background:#ffe5e5;color:#b42318;border:1px solid #f2a3a3;box-shadow:0 2px 7px #b423181c;}
+.balance-chip.balance-good{background:#e2f7eb;color:#12613c;border:1px solid #a8dfbd;}
+.tier-badge,.contribution-amount{display:inline-block;border-radius:8px;padding:6px 9px;font-size:12px;font-weight:950;white-space:nowrap;}
+.tier-gold{background:linear-gradient(135deg,#fff1a8,#e7b52f 58%,#bd8615);color:#513600;border:1px solid #d6a52a;box-shadow:inset 0 1px #fff9,0 2px 6px #9b701c25;}
+.tier-silver{background:linear-gradient(135deg,#fff,#dce3ec 58%,#aeb9c7);color:#263449;border:1px solid #aeb9c7;box-shadow:inset 0 1px #fff,0 2px 6px #52657d20;}
+.tier-other{background:#e8eef6;color:#34445a;border:1px solid #cbd5e1;}
+#wallList .table-total td{font-size:12px;}
+@media(max-width:650px){
+ .wrap{padding:9px 10px 14px;}
+ #stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+ #stats .statcard{min-height:72px;padding:10px;}
+ #stats .statlabel{font-size:9px;}
+ .event-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
+ .event-detail{padding:7px 6px;}
+ .event-detail strong{font-size:11px;}
+ .event-detail span{font-size:8px;}
+ .tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+ .tabs button{font-size:11px;padding:9px 6px;}
+ .network-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+ .network-card{padding:10px;}
+ .network-code{font-size:18px;letter-spacing:.02em;}
+ .network-name strong{font-size:12px;}
+ .network-name small{font-size:9px;}
+ .network-card .dialbtn{font-size:11px;padding:8px 9px;}
+ #wallList table{min-width:560px;}
+}
+@media(max-width:380px){.event-details{grid-template-columns:1fr}.network-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){body:before,body:after,#stats .statcard{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -201,13 +279,6 @@ body:after{background:radial-gradient(ellipse at 50% 0%,#ffd95b12,transparent 55
   </div>
 
   <section id="home" class="tab">
-    <section class="card reunion-reminder">
-      <div class="afterparty-kicker">YOUR REUNION REMINDER</div>
-      <h2>We look forward to welcoming you back!</h2>
-      <p><strong>30th December 2026 · 10:00 AM – 6:00 PM</strong><br>Kitgum High School</p>
-      <p>Come reconnect with old friends, celebrate our shared heritage and make new memories.</p>
-      <div class="afterparty-note"><span class="spark">✦</span> <strong>After-party:</strong> The celebration continues at <strong>D Plus Kitgum</strong>.</div>
-    </section>
 
     <div class="card payment-panel">
       <h2 class="sectiontitle">Make Payments</h2>
@@ -289,9 +360,9 @@ const API='https://vunbjbnkdsgsipkdkxoa.supabase.co/functions/v1/khs-portal';let
 const fmt=n=>'UGX '+Number(n||0).toLocaleString('en-US');
 const msg=(el,t,ok=false)=>{el.textContent=t;el.className=ok?'success':'error'};
 async function call(payload){const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});let d={};try{d=await r.json()}catch{}if(!r.ok)throw new Error(d.error||'Request failed ('+r.status+')');return d}
-async function loadPublic(){try{const d=await call({action:'public_wall'});const list=d.records||[];const goldCount=list.filter(x=>String(x.tier||'').toLowerCase()==='gold').length;const silverCount=list.filter(x=>String(x.tier||'').toLowerCase()==='silver').length;document.getElementById('goldMembers').textContent=goldCount;document.getElementById('silverMembers').textContent=silverCount;document.getElementById('pendingCount').textContent=Number(d.pending||0);document.getElementById('total').textContent=fmt(d.total);const hosts=[document.getElementById('wallList'),document.getElementById('homeWallList')].filter(Boolean);if(!hosts.length)return;if(!list.length){hosts.forEach(host=>host.innerHTML='<div class="empty-state">No approved contributions yet. Approved members will appear here.</div>');return;}const rows=list.map((x,i)=>{const paid=Number(x.amount_paid||0),bal=Math.max(0,30000-paid);return `<tr><td class="member-no">${String(i+1).padStart(2,'0')}</td><td><strong>${esc(x.full_name)}</strong></td><td>${fmt(paid)}</td><td><span class="badge approved">${esc(String(x.tier||'').toUpperCase())}</span></td><td><span class="balance-chip ${bal?'balance-due':'balance-good'}">${bal?fmt(bal)+' DUE':'FULLY PAID'}</span></td></tr>`}).join('');const table=`<table><thead><tr><th>No.</th><th>Member name</th><th>Contribution</th><th>Stage</th><th>Balance</th></tr></thead><tbody>${rows}</tbody><tfoot><tr class="table-total"><td colspan="2">TOTAL APPROVED CONTRIBUTIONS</td><td colspan="3">${fmt(d.total)}</td></tr></tfoot></table>`;hosts.forEach(host=>host.innerHTML=table)}catch(e){document.getElementById('wallList').textContent='Unable to load public records. '+e.message}}
+async function loadPublic(){try{const d=await call({action:'public_wall'});const list=d.records||[];const goldCount=list.filter(x=>String(x.tier||'').toLowerCase()==='gold').length;const silverCount=list.filter(x=>String(x.tier||'').toLowerCase()==='silver').length;document.getElementById('goldMembers').textContent=goldCount;document.getElementById('silverMembers').textContent=silverCount;document.getElementById('pendingCount').textContent=Number(d.pending||0);document.getElementById('total').textContent=fmt(d.total);const hosts=[document.getElementById('wallList'),document.getElementById('homeWallList')].filter(Boolean);if(!hosts.length)return;if(!list.length){hosts.forEach(host=>host.innerHTML='<div class="empty-state">No approved contributions yet. Approved members will appear here.</div>');return;}const rows=list.map((x,i)=>{const paid=Number(x.amount_paid||0),bal=Math.max(0,30000-paid),tier=String(x.tier||'').toLowerCase(),tierClass=tier==='gold'?'tier-gold':tier==='silver'?'tier-silver':'tier-other';return `<tr><td class="member-no">${String(i+1).padStart(2,'0')}</td><td><strong>${esc(x.full_name)}</strong></td><td><span class="contribution-amount ${tierClass}">${fmt(paid)}</span></td><td><span class="tier-badge ${tierClass}">${esc(tier.toUpperCase())}</span></td><td><span class="balance-chip ${bal?'balance-due':'balance-good'}">${bal?fmt(bal)+' DUE':'FULLY PAID'}</span></td></tr>`}).join('');const table=`<table><thead><tr><th>No.</th><th>Member name</th><th>Contribution</th><th>Stage</th><th>Balance</th></tr></thead><tbody>${rows}</tbody><tfoot><tr class="table-total"><td colspan="2">TOTAL APPROVED CONTRIBUTIONS</td><td colspan="3">${fmt(d.total)}</td></tr></tfoot></table>`;hosts.forEach(host=>host.innerHTML=table)}catch(e){document.getElementById('wallList').textContent='Unable to load public records. '+e.message}}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));document.getElementById(b.dataset.tab).classList.remove('hidden');if(b.dataset.tab==='wall')loadPublic()});
+function showTab(name){const target=document.getElementById(name);if(!target)return;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('active',x.dataset.tab===name));document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));target.classList.remove('hidden');if(name==='wall')loadPublic();window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
 document.getElementById('regForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);const p=Object.fromEntries(f.entries());p.amount_paid=Number(p.amount_paid);p.action='register';const m=document.getElementById('regMsg');m.textContent='Submitting…';try{const d=await call(p);msg(m,d.message||'Submitted successfully.',true);e.target.reset()}catch(err){msg(m,err.message)}};
 async function adminLoad(){const d=await call({action:'admin_list',admin_password:adminPassword});records=d.records||[];document.getElementById('adminRows').innerHTML=records.map(x=>`<tr class='${x.status==='pending'?'pendingrow':''}'><td>${esc(x.full_name)}<br><small>${esc(x.phone)}</small></td><td>${esc(x.tier)}</td><td>${fmt(x.amount_paid)}</td><td><span class="badge ${esc(x.status)}">${esc(x.status)}</span></td><td>${esc(x.transaction_id||'Cash')}<br><small>${esc(x.school_year||'')}</small></td><td><div class="actions">${x.status==='pending'?`<button onclick="updateStatus('${esc(x.id)}','approved')">Verify & Approve</button><button class="danger" onclick="updateStatus('${esc(x.id)}','rejected')">Reject</button>`:`<button class="secondary" onclick="updateStatus('${esc(x.id)}','pending')">Set pending</button>`}</div></td></tr>`).join('')}
 window.updateStatus=async(id,status)=>{const row=records.find(r=>r.id===id);if(status==='approved'&&row){if(!confirm('Verify this payment before approving.\n\nMember: '+row.full_name+'\nAmount: '+fmt(row.amount_paid)+'\nTransaction ID: '+(row.transaction_id||'Cash entry')+'\n\nHave you confirmed this transaction in the mobile-money account?'))return;}if(status==='rejected'&&row&&!confirm('Reject payment entry for '+row.full_name+'?'))return;try{await call({action:'admin_update',admin_password:adminPassword,id,status});await adminLoad();await loadPublic()}catch(e){alert(e.message)}};
