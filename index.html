@@ -142,6 +142,10 @@ body:after{background:radial-gradient(ellipse at 50% 0%,#ffd95b12,transparent 55
 .network-code{font-size:clamp(22px,4vw,30px);font-weight:950;letter-spacing:.08em;margin:16px 0 10px}
 .network-card .dialbtn{margin:0;background:#fff;color:#152747;padding:10px 16px;box-shadow:0 4px 12px #0002}
 .payment-hint{font-size:13px;line-height:1.55;color:#53657d;margin:14px 2px 0}
+.register-prompt,.reunion-reminder{position:relative;overflow:hidden;border:1px solid #d8b84b;background:linear-gradient(120deg,#fff,#f5f8ff 65%,#fff8df);box-shadow:0 10px 26px #061b5530;padding:20px;border-radius:18px;margin:16px 0}
+.register-prompt h2,.reunion-reminder h2{margin:7px 0;color:#102d62}
+.register-prompt p,.reunion-reminder p{line-height:1.55;color:#30415d}
+.register-prompt button{margin-top:8px;border:0;border-radius:999px;padding:12px 20px;background:linear-gradient(100deg,#123b75,#2563eb);color:#fff;font-weight:850;box-shadow:0 6px 18px #123b7540}
 .afterparty-card{position:relative;overflow:hidden;background:linear-gradient(115deg,#071943,#123f83 58%,#7a5411);border:1px solid #f2cf52;color:#fff;box-shadow:0 12px 30px #0006}
 .afterparty-card:after{content:"✦  ✧  ✦";position:absolute;right:14px;top:12px;color:#ffdf70;font-size:22px;letter-spacing:8px;opacity:.8;animation:partyGlow 2.8s ease-in-out infinite alternate}
 .afterparty-kicker{font-size:10px;letter-spacing:.2em;font-weight:900;color:#ffdf70}
@@ -163,6 +167,10 @@ body:after{background:radial-gradient(ellipse at 50% 0%,#ffd95b12,transparent 55
 @media(max-width:600px){.network-grid{grid-template-columns:1fr}.network-card{padding:14px}.afterparty-card:after{font-size:16px;letter-spacing:4px}}
 @media(prefers-reduced-motion:reduce){body:before,body:after,.event-hero,.statcard,.afterparty-card,.network-card{animation:none!important}}
 
+
+.register-prompt .register-arrow{display:inline-flex;align-items:center;gap:12px;font-size:16px;padding:14px 24px;background:linear-gradient(100deg,#123b75,#2563eb);color:#fff;border:0;border-radius:999px;font-weight:900;box-shadow:0 8px 22px #123b7540;cursor:pointer}
+.register-prompt .register-arrow:after{content:"→";font-size:23px;line-height:1}
+
 </style>
 </head>
 <body>
@@ -178,6 +186,13 @@ body:after{background:radial-gradient(ellipse at 50% 0%,#ffd95b12,transparent 55
     </div>
   </section>
 
+  <div class="grid" id="stats">
+    <div class="card statcard"><div class="statlabel">TOTAL AMOUNT COLLECTED</div><div class="stat" id="total">UGX 0</div></div>
+    <div class="card statcard"><div class="statlabel">GOLD MEMBERS</div><div class="stat" id="goldMembers">0</div></div>
+    <div class="card statcard"><div class="statlabel">SILVER MEMBERS</div><div class="stat" id="silverMembers">0</div></div>
+    <div class="card statcard"><div class="statlabel">PENDING MEMBERS</div><div class="stat" id="pendingCount">0</div></div>
+  </div>
+
   <div class="tabs">
     <button class="active" data-tab="home">⌂ Home</button>
     <button data-tab="register">♟ Register</button>
@@ -186,8 +201,16 @@ body:after{background:radial-gradient(ellipse at 50% 0%,#ffd95b12,transparent 55
   </div>
 
   <section id="home" class="tab">
+    <section class="card reunion-reminder">
+      <div class="afterparty-kicker">YOUR REUNION REMINDER</div>
+      <h2>We look forward to welcoming you back!</h2>
+      <p><strong>30th December 2026 · 10:00 AM – 6:00 PM</strong><br>Kitgum High School</p>
+      <p>Come reconnect with old friends, celebrate our shared heritage and make new memories.</p>
+      <div class="afterparty-note"><span class="spark">✦</span> <strong>After-party:</strong> The celebration continues at <strong>D Plus Kitgum</strong>.</div>
+    </section>
+
     <div class="card payment-panel">
-      <h2 class="sectiontitle">Make a Payment</h2>
+      <h2 class="sectiontitle">Make Payments</h2>
       <div class="network-grid">
         <article class="network-card airtel-card">
           <div class="network-name"><span class="network-mark">A</span><div><strong>Airtel Money</strong><small>Merchant payment</small></div></div>
@@ -200,20 +223,16 @@ body:after{background:radial-gradient(ellipse at 50% 0%,#ffd95b12,transparent 55
           <a class="dialbtn" href="tel:*165*3*65625544%23">Dial MTN</a>
         </article>
       </div>
-      <p class="payment-hint">After paying, go to Register and submit your transaction reference. Payments remain pending until verified by the administrator.</p>
+      <p class="payment-hint">After paying, continue to Register and submit your transaction reference. Payments remain pending until verified by the administrator.</p>
     </div>
-    <div class="grid" id="stats">
-      <div class="card statcard"><div class="statlabel">GOLD MEMBERS</div><div class="stat" id="goldMembers">0</div></div>
-      <div class="card statcard"><div class="statlabel">SILVER MEMBERS</div><div class="stat" id="silverMembers">0</div></div>
-      <div class="card statcard"><div class="statlabel">PENDING MEMBERS</div><div class="stat" id="pendingCount">0</div></div>
-      <div class="card statcard"><div class="statlabel">TOTAL CONTRIBUTION</div><div class="stat" id="total">UGX 0</div></div>
-    </div>
-    <section class="card afterparty-card">
-      <div class="afterparty-kicker">THE CELEBRATION CONTINUES</div>
-      <h2>After Party Plan</h2>
-      <p>After the official reunion programme, the celebration continues with music, dancing and time to reconnect with fellow Old Students.</p>
-      <div class="afterparty-note"><span class="spark">✦</span> Detailed after-party programme and arrangements will be announced soon.</div>
+
+    <section class="card register-prompt">
+      <div class="afterparty-kicker">NEXT STEP</div>
+      <h2>Have you made your contribution?</h2>
+      <p>Follow the arrow to register your details and submit your payment transaction reference for verification.</p>
+      <button type="button" class="register-arrow" data-tab="register">➜ Go to Register</button>
     </section>
+
     <div class="whatsapp-row"><a class="whatsapp-link" href="https://wa.me/256748185680?text=Hello%20Ricky%2C%20I%27m%20contacting%20you%20for%20guidance%20regarding%20the%20KHS%202026%20Reunion%20Payment%20Portal.%20I%20need%20help%20with%20my%20contribution%20or%20registration" target="_blank" rel="noopener">☘ NEED HELP? CHAT WITH RICKY — 0748185680</a></div>
     <div class="card"><h2 class="sectiontitle">Members Contributed</h2><div id="homeWallList" class="tablewrap" aria-live="polite">Loading approved members…</div></div>
   </section>
