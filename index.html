@@ -14,15 +14,45 @@
 @media(max-width:760px){.wrap{padding:14px 13px 0}.masthead{padding:7px 2px 17px}.official{font-size:8px;padding:7px 9px}.event-hero{min-height:0;padding:34px 23px;border-radius:19px}.event-hero h2{font-size:48px}.event-details{gap:15px}.event-detail{min-width:42%;border:0;padding:0;margin:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.statcard{padding:16px}.statlabel{font-size:8px}.stat{font-size:24px}.tabs{top:4px;overflow-x:auto;flex-wrap:nowrap}.tabs button{white-space:nowrap;padding:10px 12px}.network-grid{grid-template-columns:1fr}.register-prompt{align-items:flex-start;flex-direction:column}.register-arrow{width:100%}.card{padding:18px}.sectiontitle{font-size:22px}.footer{margin-left:-13px;margin-right:-13px}#admin table{min-width:760px}}
 @media(max-width:390px){.brandcopy strong{font-size:14px}.official{max-width:112px;text-align:center;line-height:1.4}.event-hero h2{font-size:40px}.event-slogan{font-size:15px}.event-detail strong{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* KHS CELEBRATION THEME — colour, clarity and motion */
+:root{--ink:#172033;--navy:#123b75;--navy2:#0b2b59;--gold:#f4c400;--gold2:#ffe77a;--paper:#f1f4f8;--line:#dce3ec;--muted:#64748b;--shadow:0 14px 36px rgba(18,59,117,.12)}
+body{background:linear-gradient(135deg,#f4f6fa 0%,#e9eef5 50%,#fff9df 100%);color:#172033}
+body:before{opacity:.22;background-image:radial-gradient(#1d5da0 0.7px,transparent .7px);background-size:22px 22px}
+.wrap{max-width:1120px;position:relative;z-index:1}
+.masthead{padding-bottom:17px}.crest{background:linear-gradient(145deg,#174b91,#0b2b59);border:2px solid var(--gold);color:#ffdf42;box-shadow:0 7px 20px #123b7533}.brandcopy strong{color:#123b75}.brandcopy span{color:#a17a00}.official{background:#fff3a8;border:1px solid #f0c900;color:#173c70}
+.event-hero{min-height:280px;border:2px solid #f4c400;background:linear-gradient(115deg,#0b2c5c 0%,#1456a0 58%,#1974bd 100%);box-shadow:0 20px 48px #123b7530}
+.event-hero:before{border-color:#ffe45a99;box-shadow:0 0 0 35px #ffe45a18,0 0 0 75px #ffffff12;animation:orbitGlow 9s linear infinite}
+.event-hero:after{color:#ffffff16}
+.event-hero .eyebrow{color:#ffdf38}.event-hero h2{color:#fff;text-shadow:0 3px 18px #061b3c66}.event-slogan{color:#eef6ff}.event-detail span{color:#ffdf38}.event-detail strong{color:#fff}
+/* moving disco beams */
+.event-hero{overflow:hidden}
+.event-hero .disco-beams{position:absolute;inset:-70% -25%;z-index:0;pointer-events:none;opacity:.55;background:conic-gradient(from 0deg at 50% 50%,transparent 0 12deg,#ffdf3820 13deg 17deg,transparent 18deg 55deg,#7bd4ff24 56deg 61deg,transparent 62deg 115deg,#ff5ca824 116deg 121deg,transparent 122deg 180deg);animation:discoSpin 18s linear infinite;mix-blend-mode:screen}
+@keyframes discoSpin{to{transform:rotate(360deg)}}@keyframes orbitGlow{to{transform:rotate(360deg)}}
+.grid{gap:12px;margin:14px 0}.statcard{border:1px solid #d5dfeb;border-top:4px solid #f4c400;border-radius:15px;background:linear-gradient(135deg,#fff,#f4f8ff);padding:14px 18px;box-shadow:0 8px 22px #123b7510}.statlabel{color:#315b8b}.stat{color:#123b75}
+.tabs{border:1px solid #d4deeb;background:#ffffffed;box-shadow:0 8px 24px #123b7518}.tabs button{color:#34516f}.tabs button.active{background:#123b75;color:#ffdf38;border-color:#f4c400}.tabs button:hover{background:#fff5b8;color:#123b75}
+.card{border-color:#dce4ef;background:#fff;box-shadow:0 12px 30px #123b7510}.sectiontitle{color:#123b75;border-bottom-color:#e5ebf2}.network-card{background:linear-gradient(135deg,#fff 0%,#eef5ff 100%);border-color:#d5e1ef}.network-mark{background:#123b75;color:#ffdf38}.network-code{color:#123b75}.dialbtn,button{background:#123b75;color:#fff;border-color:#123b75}.dialbtn{border-color:#f4c400;color:#ffdf38}.dialbtn:hover,button:hover{background:#1d5da0}.secondary{background:#edf2f8!important;color:#123b75!important;border-color:#d5dfeb!important}.notice{background:#fff9d9;border-color:#f2df75;color:#574600}.payment-hint{background:#fff9d9;border-left-color:#f4c400;color:#45566d}.register-prompt{background:linear-gradient(110deg,#fff6b9,#edf5ff);border-color:#efd75a}.register-prompt h2{color:#123b75}.afterparty-kicker{color:#9a7600}.whatsapp-link{background:#e8f7ed;color:#17613a;border-color:#b9e2c7}
+.footer{background:linear-gradient(100deg,#0b2b59,#1456a0);border-top:4px solid #f4c400;color:#eaf3ff}
+/* Simpler homepage */
+.home-intro{position:relative;overflow:hidden;padding:26px 28px;border:1px solid #d5e2f2;border-left:6px solid #f4c400;background:linear-gradient(115deg,#fff 0%,#f1f7ff 100%);border-radius:18px;box-shadow:0 12px 28px #123b7510;margin-bottom:16px}
+.home-intro h2{margin:0 0 8px;color:#123b75;font:700 clamp(25px,4vw,36px)/1.1 Georgia,serif}.home-intro p{margin:0;color:#53657c;font-size:14px;line-height:1.55;max-width:650px}.home-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:19px}.home-actions button{min-width:145px}.home-actions .bright{background:#f4c400;color:#142e52;border-color:#e2b600}.home-actions .light{background:#fff;color:#123b75;border:1px solid #cbd8e8}.home-eventline{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.home-eventline span{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border-radius:9px;background:#e8f0fb;color:#174579;font-size:12px;font-weight:750}.pay-details{margin:0 0 15px;border:1px solid #d9e3ef;border-radius:14px;background:#fff;overflow:hidden}.pay-details summary{cursor:pointer;padding:15px 18px;background:#edf4fd;color:#123b75;font-size:13px;font-weight:850;list-style:none}.pay-details summary:after{content:'＋';float:right;color:#b28a00}.pay-details[open] summary:after{content:'−'}.pay-details .payment-panel{border:0;box-shadow:none;margin:0}.home-help{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:10px 15px;border-radius:999px;background:#e9f7ee;border:1px solid #bde4ca;color:#17613a;text-decoration:none;font-size:12px;font-weight:850}
+/* floating reunion balloons */
+.party-balloons{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:2}.balloon{position:absolute;bottom:-100px;width:25px;height:32px;border-radius:50% 50% 46% 46%;opacity:.72;animation:floatBalloon 17s linear infinite}.balloon:after{content:'';position:absolute;left:50%;top:30px;height:48px;border-left:1px solid #77869a66}.balloon:nth-child(1){left:7%;background:#f4c400;animation-delay:-3s}.balloon:nth-child(2){left:24%;background:#2b78c5;animation-delay:-12s;animation-duration:21s}.balloon:nth-child(3){left:72%;background:#f4c400;animation-delay:-8s;animation-duration:19s}.balloon:nth-child(4){left:91%;background:#2b78c5;animation-delay:-15s;animation-duration:23s}.balloon:nth-child(5){left:48%;background:#e9edf4;animation-delay:-5s;animation-duration:20s}
+@keyframes floatBalloon{0%{transform:translateY(0) rotate(-7deg)}50%{transform:translateY(-58vh) rotate(8deg)}100%{transform:translateY(-120vh) rotate(-5deg)}}
+@media(max-width:760px){.home-intro{padding:22px 18px}.home-eventline{gap:7px}.home-eventline span{font-size:11px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.event-hero{min-height:0}.party-balloons{opacity:.55}}
+@media(prefers-reduced-motion:reduce){.disco-beams,.event-hero:before,.balloon{animation:none!important}}
+
 </style>
 </head>
 <body>
+<div class="party-balloons" aria-hidden="true"><i class="balloon"></i><i class="balloon"></i><i class="balloon"></i><i class="balloon"></i><i class="balloon"></i></div>
 <div class="wrap">
   <div class="masthead">
     <div class="brandmark"><div class="crest" aria-label="KHS monogram">KHS</div><div class="brandcopy"><strong>Kitgum High School</strong><span>Old Students Association</span></div></div>
     <div class="official">Official Reunion Portal · 2026</div>
   </div>
   <section class="card event-hero" aria-label="Reunion event information">
+    <div class="disco-beams" aria-hidden="true"></div>
     <div class="eyebrow">KITGUM HIGH SCHOOL OLD STUDENTS</div>
     <h2>One School.<br>Many Generations.</h2>
     <p class="event-slogan">The KHS Old Students Reunion 2026 — honouring our heritage, reconnecting generations and inspiring a brighter future.</p>
@@ -34,10 +64,9 @@
   </section>
 
   <div class="grid" id="stats">
-    <div class="card statcard"><div class="statlabel">TOTAL AMOUNT COLLECTED</div><div class="stat" id="total">UGX 0</div></div>
-    <div class="card statcard"><div class="statlabel">GOLD MEMBERS</div><div class="stat" id="goldMembers">0</div></div>
-    <div class="card statcard"><div class="statlabel">SILVER MEMBERS</div><div class="stat" id="silverMembers">0</div></div>
-    <div class="card statcard"><div class="statlabel">PENDING MEMBERS</div><div class="stat" id="pendingCount">0</div></div>
+    <div class="card statcard"><div class="statlabel">TOTAL CONTRIBUTIONS</div><div class="stat" id="total">UGX 0</div></div>
+    <div class="card statcard"><div class="statlabel">CONTRIBUTORS</div><div class="stat" id="memberCount">0</div></div>
+    <span id="goldMembers" hidden>0</span><span id="silverMembers" hidden>0</span><span id="pendingCount" hidden>0</span>
   </div>
 
   <div class="tabs">
@@ -48,33 +77,34 @@
   </div>
 
   <section id="home" class="tab">
-
-    <div class="card payment-panel">
-      <h2 class="sectiontitle">Contribution & Payment</h2>
-      <div class="network-grid">
-        <article class="network-card airtel-card">
-          <div class="network-name"><span class="network-mark">A</span><div><strong>Airtel Money</strong><small>Merchant payment</small></div></div>
-          <div class="network-code">7277249</div>
-          <a class="dialbtn" href="tel:*185*9*7277249%23">Dial Airtel</a>
-        </article>
-        <article class="network-card mtn-card">
-          <div class="network-name"><span class="network-mark">M</span><div><strong>MTN Mobile Money</strong><small>Merchant payment</small></div></div>
-          <div class="network-code">65625544</div>
-          <a class="dialbtn" href="tel:*165*3*65625544%23">Dial MTN</a>
-        </article>
+    <div class="home-intro">
+      <div class="eyebrow">WELCOME BACK, KHS OLD STUDENTS</div>
+      <h2>Our school. Our story. Our reunion.</h2>
+      <p>Reconnect with classmates, celebrate our shared heritage and be part of the KHS 2026 Reunion.</p>
+      <div class="home-actions">
+        <button type="button" class="bright" data-tab="register">Register contribution</button>
+        <button type="button" class="light" data-tab="wall">View contributors</button>
       </div>
-      <p class="payment-hint">After paying, continue to Register and submit your transaction reference. Payments remain pending until verified by the administrator.</p>
     </div>
-
-    <section class="card register-prompt">
-      <div class="afterparty-kicker">NEXT STEP</div>
-      <h2>Have you made your contribution?</h2>
-      <p>Follow the arrow to register your details and submit your payment transaction reference for verification.</p>
-      <button type="button" class="register-arrow" data-tab="register">➜ Go to Register</button>
-    </section>
-
-    <div class="whatsapp-row"><a class="whatsapp-link" href="https://wa.me/256748185680?text=Hello%20Ricky%2C%20I%27m%20contacting%20you%20for%20guidance%20regarding%20the%20KHS%202026%20Reunion%20Payment%20Portal.%20I%20need%20help%20with%20my%20contribution%20or%20registration" target="_blank" rel="noopener">☘ NEED HELP? CHAT WITH RICKY — 0748185680</a></div>
-    <div class="card"><h2 class="sectiontitle">Members Contributed</h2><div id="homeWallList" class="tablewrap" aria-live="polite">Loading approved members…</div></div>
+    <details class="pay-details">
+      <summary>Payment options &amp; instructions</summary>
+      <div class="card payment-panel">
+        <div class="network-grid">
+          <article class="network-card airtel-card">
+            <div class="network-name"><span class="network-mark">A</span><div><strong>Airtel Money</strong><small>Merchant payment</small></div></div>
+            <div class="network-code">7277249</div>
+            <a class="dialbtn" href="tel:*185*9*7277249%23">Dial Airtel</a>
+          </article>
+          <article class="network-card mtn-card">
+            <div class="network-name"><span class="network-mark">M</span><div><strong>MTN Mobile Money</strong><small>Merchant payment</small></div></div>
+            <div class="network-code">65625544</div>
+            <a class="dialbtn" href="tel:*165*3*65625544%23">Dial MTN</a>
+          </article>
+        </div>
+        <p class="payment-hint">After paying, register your details and transaction reference. Contributions are published after administrator verification.</p>
+      </div>
+    </details>
+    <a class="home-help" href="https://wa.me/256748185680?text=Hello%20Ricky%2C%20I%27m%20contacting%20you%20for%20guidance%20regarding%20the%20KHS%202026%20Reunion%20Payment%20Portal." target="_blank" rel="noopener">☘ Need help? Chat with Ricky · 0748185680</a>
   </section>
 
   <section id="register" class="tab hidden">
@@ -129,7 +159,7 @@ const API='https://vunbjbnkdsgsipkdkxoa.supabase.co/functions/v1/khs-portal';let
 const fmt=n=>'UGX '+Number(n||0).toLocaleString('en-US');
 const msg=(el,t,ok=false)=>{el.textContent=t;el.className=ok?'success':'error'};
 async function call(payload){const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});let d={};try{d=await r.json()}catch{}if(!r.ok)throw new Error(d.error||'Request failed ('+r.status+')');return d}
-async function loadPublic(){try{const d=await call({action:'public_wall'});const list=d.records||[];const goldCount=list.filter(x=>String(x.tier||'').toLowerCase()==='gold').length;const silverCount=list.filter(x=>String(x.tier||'').toLowerCase()==='silver').length;document.getElementById('goldMembers').textContent=goldCount;document.getElementById('silverMembers').textContent=silverCount;document.getElementById('pendingCount').textContent=Number(d.pending||0);document.getElementById('total').textContent=fmt(d.total);const hosts=[document.getElementById('wallList'),document.getElementById('homeWallList')].filter(Boolean);if(!hosts.length)return;if(!list.length){hosts.forEach(host=>host.innerHTML='<div class="empty-state">No approved contributions yet. Approved members will appear here.</div>');return;}const rows=list.map((x,i)=>{const paid=Number(x.amount_paid||0),bal=Math.max(0,30000-paid),tier=String(x.tier||'').toLowerCase(),tierClass=tier==='gold'?'tier-gold':tier==='silver'?'tier-silver':'tier-other';return `<tr><td class="member-no">${String(i+1).padStart(2,'0')}</td><td><strong>${esc(x.full_name)}</strong></td><td><span class="contribution-amount ${tierClass}">${fmt(paid)}</span></td><td><span class="tier-badge ${tierClass}">${esc(tier.toUpperCase())}</span></td><td><span class="balance-chip ${bal?'balance-due':'balance-good'}">${bal?fmt(bal)+' DUE':'FULLY PAID'}</span></td></tr>`}).join('');const table=`<table><thead><tr><th>No.</th><th>Member name</th><th>Contribution</th><th>Stage</th><th>Balance</th></tr></thead><tbody>${rows}</tbody><tfoot><tr class="table-total"><td colspan="2">TOTAL APPROVED CONTRIBUTIONS</td><td colspan="3">${fmt(d.total)}</td></tr></tfoot></table>`;hosts.forEach(host=>host.innerHTML=table)}catch(e){document.getElementById('wallList').textContent='Unable to load public records. '+e.message}}
+async function loadPublic(){try{const d=await call({action:'public_wall'});const list=d.records||[];const goldCount=list.filter(x=>String(x.tier||'').toLowerCase()==='gold').length;const silverCount=list.filter(x=>String(x.tier||'').toLowerCase()==='silver').length;document.getElementById('goldMembers').textContent=goldCount;document.getElementById('silverMembers').textContent=silverCount;document.getElementById('pendingCount').textContent=Number(d.pending||0);document.getElementById('total').textContent=fmt(d.total);const mc=document.getElementById('memberCount');if(mc)mc.textContent=list.length;const hosts=[document.getElementById('wallList'),document.getElementById('homeWallList')].filter(Boolean);if(!hosts.length)return;if(!list.length){hosts.forEach(host=>host.innerHTML='<div class="empty-state">No approved contributions yet. Approved members will appear here.</div>');return;}const rows=list.map((x,i)=>{const paid=Number(x.amount_paid||0),bal=Math.max(0,30000-paid),tier=String(x.tier||'').toLowerCase(),tierClass=tier==='gold'?'tier-gold':tier==='silver'?'tier-silver':'tier-other';return `<tr><td class="member-no">${String(i+1).padStart(2,'0')}</td><td><strong>${esc(x.full_name)}</strong></td><td><span class="contribution-amount ${tierClass}">${fmt(paid)}</span></td><td><span class="tier-badge ${tierClass}">${esc(tier.toUpperCase())}</span></td><td><span class="balance-chip ${bal?'balance-due':'balance-good'}">${bal?fmt(bal)+' DUE':'FULLY PAID'}</span></td></tr>`}).join('');const table=`<table><thead><tr><th>No.</th><th>Member name</th><th>Contribution</th><th>Stage</th><th>Balance</th></tr></thead><tbody>${rows}</tbody><tfoot><tr class="table-total"><td colspan="2">TOTAL APPROVED CONTRIBUTIONS</td><td colspan="3">${fmt(d.total)}</td></tr></tfoot></table>`;hosts.forEach(host=>host.innerHTML=table)}catch(e){document.getElementById('wallList').textContent='Unable to load public records. '+e.message}}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function showTab(name){const target=document.getElementById(name);if(!target)return;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('active',x.dataset.tab===name));document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));target.classList.remove('hidden');if(name==='wall')loadPublic();window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
 document.getElementById('regForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);const p=Object.fromEntries(f.entries());p.amount_paid=Number(p.amount_paid);p.action='register';const m=document.getElementById('regMsg');m.textContent='Submitting…';try{const d=await call(p);msg(m,d.message||'Submitted successfully.',true);e.target.reset()}catch(err){msg(m,err.message)}};
